@@ -1,0 +1,16 @@
+{
+  "name": "the-roam-report",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:seed": "npm --prefix server run db:seed",
+    "typecheck": "npx --prefix server tsc --noEmit && npx --prefix client tsc --noEmit"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

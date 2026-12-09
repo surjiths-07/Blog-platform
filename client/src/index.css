@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #FAF8F4;
+    --surface: #FFFFFF;
+    --surface-warm: #F4EFE6;
+    --sky: #C6DDF5;
+    --cobalt: #3B72CB;
+    --cobalt-dark: #2B59A6;
+    --terracotta: #B87B48;
+    --espresso: #4F3D2F;
+    --taupe: #7D6A5A;
+    --muted: #9C8A7A;
+    --border-warm: #E6DFD3;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--canvas);
+    color: var(--espresso);
+  }
+}
+
+.font-display {
+  font-family: 'Alfa Slab One', Georgia, serif;
+  letter-spacing: -0.015em;
+}
+
+.font-serif-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-sans-editorial {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Editorial focus ring */
+:focus-visible {
+  outline: 2px solid #3B72CB;
+  outline-offset: 2px;
+}
+
+/* Smooth fade-in for cards and pages */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.35s ease-out both;
+}
